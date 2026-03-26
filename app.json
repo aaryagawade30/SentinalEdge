@@ -1,0 +1,28 @@
+{
+  "expo": {
+    "name": "SentinelEdge",
+    "slug": "sentineledge",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "backgroundColor": "#0a0a0f"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.sentineledge.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0a0a0f"
+      },
+      "package": "com.sentineledge.app"
+    },
+    "plugins": [
+      "expo-font"
+    ]
+  }
+}

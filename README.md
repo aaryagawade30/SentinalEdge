@@ -1,6 +1,6 @@
 # 🛡️ SentinelEdge — Expo App
 
-## Run on your PHONE in 3 steps (no Android Studio needed!)
+## Run on your PHONE in 3 steps (no Android Studio needed!) 
 
 ### Step 1 — Install Expo Go on your phone
 - Android: https://play.google.com/store/apps/details?id=host.exp.exponent
